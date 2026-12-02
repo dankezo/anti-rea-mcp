@@ -17,12 +17,12 @@
       "transport": {
         "type": "stdio"
       },
-      "version": "3.3.4"
+      "version": "3.3.5"
     }
   ],
   "repository": {
     "source": "github",
     "url": "https://github.com/dankezo/antiRea"
   },
-  "version": "3.3.4"
+  "version": "3.3.5"
 }
