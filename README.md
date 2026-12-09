@@ -1,5 +1,7 @@
 # @dannyphan190/anti-rea-mcp
 
+[Browse antiRea MCP on Glama](https://glama.ai/mcp/servers/dankezo/anti-rea-mcp) for its tool inventory and quality checks.
+
 [![Listed on MCP Servers](https://img.shields.io/badge/Listed%20on-MCP%20Servers-blue)](https://mcpservers.org/servers/dankezo/antirea)
 
 [![Anti Rea MCP server](https://mcprush.com/badge/anti-rea-mcp/card.svg)](https://mcprush.com/to/anti-rea-mcp?ref=badge)
